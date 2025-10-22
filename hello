@@ -1,0 +1,5 @@
+git clone https://github.com/your-username/my-first-repo.git
+cd my-first-repo
+echo "Hello, GitHub!" > hello.txt
+git add hello.txt
+git commit -m "My first commit: Added hello.txt"
